@@ -1,0 +1,40 @@
+h1 {	
+	color: maroon;
+	text-align: center;
+}
+
+h5 {
+	text-align: center;
+}
+
+body {
+	background-color: #08BFF8;
+}
+
+div {
+	display: flex;
+	background-color: pink;
+	width: 1000px;
+	margin: 0 auto;
+	padding: 15px;
+	border-radius: 12px;
+	font-family:script typerface, Arial, sans-serif;
+	font size: 16px;
+	color: darkblue;
+}
+
+img {
+	border-radius: 15px;
+}
+
+button{
+	display: block;
+	margin: 20px auto;
+	padding: 20px;
+	border-radius: 35px;
+	background-color: lavender;
+	color: blue;
+	cursor: pointer;
+}
+
+	
